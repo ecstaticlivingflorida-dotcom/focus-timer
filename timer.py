@@ -88,8 +88,6 @@ def countdown(seconds, label, color):
     try:
         while seconds > 0 and not interrupted:
             mins, secs = divmod(seconds, 60)
-            bar_total = 20
-            elapsed_pct = 1 - (seconds / (seconds + 1))  # rough progress
             timer_str = f"  {c(color, f'{mins:02d}:{secs:02d}')}  {label}"
             sys.stdout.write(f"\r{timer_str}   ")
             sys.stdout.flush()
